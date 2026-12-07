@@ -1,0 +1,82 @@
+---HW3 PART 4: QDRANT VECTOR SEARCH---
+No book data found.
+Loading eBook...
+Total chunks: 354
+Generating embeddings and saving to Qdrant
+Inserted 20/354 chunks
+Inserted 40/354 chunks
+Inserted 60/354 chunks
+Inserted 80/354 chunks
+Inserted 100/354 chunks
+Inserted 120/354 chunks
+Inserted 140/354 chunks
+Inserted 160/354 chunks
+Inserted 180/354 chunks
+Inserted 200/354 chunks
+Inserted 220/354 chunks
+Inserted 240/354 chunks
+Inserted 260/354 chunks
+Inserted 280/354 chunks
+Inserted 300/354 chunks
+Inserted 320/354 chunks
+Inserted 340/354 chunks
+Inserted 354/354 chunks
+Book successfully saved to Qdrant!
+
+Enter search text (exit to quit): Marco Polo's journey to China
+
+Search results:
+
+Result 1
+Chunk: 2
+Score: 0.6868025660514832
+Text: ELS OF MARCO POLO. CASSELL & COMPANY, LIMITED: _LONDON, PARIS & MELBOURNE._ 1891. INTRODUCTION. Marco Polo, born in the year 1254, belonged to a noble trading family in Venice. His father, Nicolo Polo, was led, with a brother Maffei, by the enterprise of trade, to visit the Crimea. Thence they went forward to Bokhara, and from Bokhara they were drawn to the coast of the great Emperor of China, Kubla Khan. Kubla ruled over the wide regions extending to the coasts of China, which had been conquered by the Tartar Genghis Khan and his immediate followers. It was Kubla Khan who had removed the seat of Tartar government to Cambaluc--that is, Pekin--which he enlarged and glorified. He had also a summer palace at Shangtu, as Coleridge sang-- In Xanadu did Kubla Khan A stately pleasure-dome decree; Where Alph, the sacred river, ran Through caverns measureless to man Down to a sunless sea. So twice five miles of fertile ground With walls and towers were girdled round: And there were gardens brig
+
+Result 2
+Chunk: 4
+Score: 0.6431711912155151
+Text: , the brothers, Nicolo and Maffei, started again for the East; Nicolo taking with him his son Marco, then seventeen years old. Gregory X. had been appointed Pope at the time when they started, but in reply to the large invitation of Kubla to send to the East a company of civilisers in arts and religion, Pope Gregory X. sent only two Dominicans to teach theology; and even these men had not courage enough to complete the journey into China. Young Marco Polo, in company with his father and his uncle, now travelled to Ornius, an island at the north side of the entrance of the Persian Gulf, formed of rock coloured with impregnations of salt, sulphur, iron, and copper, and about twelve miles round. It yields now only a revenue from its salt; but in and after Marco Polo's time it was the great meeting-place of traders between the West and East. Its trade was transferred afterwards to Gambroon, but its old wealth suggested Ormus to Milton when he painted, at the beginning of the second book of
+
+Result 3
+Chunk: 295
+Score: 0.6363402605056763
+Text: dies. This, without doubt, was originally owing to this work of Marco Polo, who, though no geographer or seaman himself, yet left such clear and evident proofs of the possibility of reaching the most distant parts of Asia by sea, that his work was more esteemed in Portugal, where the first spirit of discovery appeared, than in Italy itself. It remains, in this place, to give a short account of the names by which he has distinguished the countries he visited, and particularly to answer the great objection raised against his work, from his not making any mention of the famous wall in China for keeping out the Tartars, which shall be done in as few words as possible. Our author following exactly the sentiments of the Tartars, distinguishes all this great country into two parts, viz., Cathay and Mangi, about which many doubts have been raised, and many disputes set on foot without any just grounds, since it is very plain that, under the denomination of Cathay, Marco Polo comprehends the si
+
+Result 4
+Chunk: 3
+Score: 0.6286495923995972
+Text: e five miles of fertile ground With walls and towers were girdled round: And there were gardens bright with sinuous rills, Where blossomed many an incense-bearing tree; And here were forests ancient as the hills Enfolding sunny spots of greenery. Here or at Pekin the Great Khan received, in the father and uncle of Marco Polo, the first men from whom he heard descriptions of the civilisation and religion of the West. As means of strength for the new Eastern Empire, Kubla sent back the two Venetians as his envoys to the Pope, offering to receive and support a body of men sent to him by the Pope as teachers of liberal arts and of Christianity. But when the brothers reached Venice again, the Pope was dead. Clement IV. died in 1269, and hie successor, Gregory X., was not appointed until September, 1271. Nicolo Polo found also that his wife was dead. After staying in Venice for about two years, the brothers, Nicolo and Maffei, started again for the East; Nicolo taking with him his son Marco,
+
+Result 5
+Chunk: 6
+Score: 0.6221879720687866
+Text: north-west provinces of China. So in the spring of 1275 the two brothers had found their way back to Kubla Khan "in Xanadu," with the young Marco in their company. If the brothers had not brought missionaries of civilisation to teach the East what was known in the West, they had brought in Marco Polo one quick-witted and observant youth, who studied languages and customs, and in all ways fitted himself to be the man who should first bring the East home to the West. Kubla Khan found him apt for his service, and appointed him, in 1277, a second-class commissioner attached to the Imperial Council. Young Marco Polo was sent presently by Kubla Khan upon a mission to Yunnan, the remotest province in South-western China, and he carried back those lively accounts of the various peoples over whom he ruled, in which he knew that Kubla found delight. The two elder Polos settled themselves in the sunshine of the Great Khan's favour, helping him as they could with suggestions for the application of
+
+Enter search text (exit to quit): Kublai Khan and the Mongol Empire
+
+Search results:
+
+Result 1
+Chunk: 99
+Score: 0.5839852094650269
+Text: is reigned six years after this, in which he conquered many provinces; and lastly, when he endeavoured to win a certain castle called Thaigin, and came somewhat too near, being shot in the knee by an arrow, he died, and was buried in the mountain Altai. The first king of the Tartars was called Zingis, the second Khen-Khan, the third Bathyn-Khan, the fourth Efu-Khan, the fifth Mangu-Khan, the sixth Kublai-Khan, whose power is greater than all his predecessors, having inherited theirs, and adding by conquest in a manner the rest of the world; for he lived near sixty years in his government. The name Khan signifieth Emperor. All the Great Khans and Princes of the blood of Zingis are carried to the mountain of Altai to be buried, wheresoever they die, although one hundred days' journey from it; and they which carry the corpse to the burial kill all those that they meet in the way, saying, "Go and serve our Lord the King in another life;" they kill also the best horses. When the body of the
+
+Result 2
+Chunk: 302
+Score: 0.5675625205039978
+Text: his son in possession of Khanbalick and of the adjacent countries. The rest of the nobility, enraged at the instances of severity before mentioned, and at the same time doubting their own safety, had immediate recourse to Zingis-Khan, and drew him a second time into Cathay, where he made himself master of the imperial city of Cambalu; the news of which accident affected Altan-Khan to such a degree, that he poisoned himself. This happened about the year 1210; and thus the Tartars became masters of the northern parts of China. They continued their conquests under the reign of the successors of Zingis-Khan, till the emperor who reigned when our author was in these parts, viz., Coplai-Khan, who in the year 1278 completed the conquest of Mangi, or the southern parts of China. The bounds of Zingis-Khan's conquests on this side was the river Hoang; but his successors annexed all the country between that river and the river of Kiang. All the rest were subdued by Coplai-Khan, and his general Pe
+
+Result 3
+Chunk: 126
+Score: 0.5433105230331421
+Text: ich he hath given to our empire, the name of Khan be blessed, and let them all die and be destroyed which will not obey him." All officers who have these tablets have privileges in writing of all things, which they are to do and demand; and the generals when they ride in public have a cloth borne over their heads, and when they sit, it is on a chair of silver. Their tablet is of three hundred sagi, which is equal to fifty ounces of gold, with the images of the sun and moon; such as have a tablet with a ger-falcon thereon, may take with them for their guard the whole army of a great commander. Cublai is a comely handsome man, of middle stature, of a very fresh complexion, black and bright eyes, well fashioned nose, and all the lineaments of his body consisting of due proportion. He has four wives, who are esteemed lawful, and the first born of them is to succeed him in the kingdom, and every one of them is called Empress, and holdeth a peculiar court, and that in a magnificent palace, h
+
+Result 4
+Chunk: 208
+Score: 0.5354713201522827
+Text: gdom, fearing no man. The king himself was also merciful towards the poor, and did not overlook them that were oppressed with necessity, or punished with penury. Besides, every year he took up twenty thousand young infants, cast off by their mothers, who, through poverty, were not able to keep them, which he brought up, and put them, when they were grown up, to some trade, marrying the young men with the maids, which he had in like manner so educated. Cublai-Khan was of a different disposition from Fanfur, and delighted only in wars and conquests; and to make himself great, he levied an army of horse and foot, and made one, named Chinsan-Baian, _i.e._, a hundred eyes, general thereof, he therefore coming with his army and a fleet to the province of Mangi, first summoned the city Coiganzu to yield obedience to his Emperor, who refused the same; he departed without any assault given to the city, and required the same of the second city, which likewise refusing, he marched forwards to the
+
+Result 5
+Chunk: 96
+Score: 0.5328748226165771
+Text: her occasions, deputing some of their nobility for that purpose. They, seeing their ruin intended, and loth to be separated one from another, went from the places where they dwelt to the desert towards the north, where they might be safe, and denied Umcan their accustomed tribute. It happened that about the year A.D. 1162, the Tartars having continued for some time in those parts, chose a king among themselves, a wise, and valiant man, named Zingis-Khan; he began to reign with such justice, that he was beloved and feared of all as a god rather than a prince, insomuch that his fame brought all the Tartars in all parts to his subjection, and he, seeing himself lord over so many valiant men, determined to leave these deserts, and commanding them to provide bows and other weapons, began to subdue cities and provinces, in which conquests he placed such just governors, that the people were not displeased. The chief of them he carried along with him, bestowing on them provisions and gifts. Se
